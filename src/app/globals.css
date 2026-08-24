@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #071018;
+  --bg-2: #0c1824;
+  --card: rgba(16, 32, 48, 0.82);
+  --line: rgba(232, 196, 110, 0.16);
+  --gold: #e8c46e;
+  --gold-2: #f6e2ad;
+  --mint: #5ee0b5;
+  --ink: #f6f1e6;
+  --muted: #9aa8b8;
+  --danger: #ff7a73;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-outfit), "Segoe UI", sans-serif;
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(232, 196, 110, 0.14), transparent 50%),
+    radial-gradient(900px 500px at 110% 8%, rgba(94, 224, 181, 0.08), transparent 46%),
+    linear-gradient(180deg, #071018 0%, #0a141e 48%, #071018 100%);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.leaflet-container {
+  background: #0b1722;
+  font-family: inherit;
+}
+
+.leaflet-control-zoom a {
+  background: #102033 !important;
+  color: #f6f1e6 !important;
+  border: 1px solid rgba(232, 196, 110, 0.25) !important;
+}
+
+.ct-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.ct-scroll::-webkit-scrollbar-thumb {
+  background: rgba(232, 196, 110, 0.28);
+  border-radius: 99px;
+}
+
+.safe-bottom {
+  padding-bottom: calc(5.6rem + env(safe-area-inset-bottom));
+}
